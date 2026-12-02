@@ -172,5 +172,4 @@ The following functionality was verified:
 Cloud & DevOps Enthusiast
 
 - Portfolio: https://shashanktj.com
-- GitHub: https://github.com/shashanksgitwithhub
 - LinkedIn: https://www.linkedin.com/in/shashank-tj-s050724/
